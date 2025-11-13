@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Productos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <img src="tienda.png" alt="Logo Tienda" class="logo">
+    <h1>Tienda de Productos</h1>
+  </header>
+
+  <!-- Estructura principal -->
+  <div class="container">
+    
+    <!-- Barra lateral -->
+    <nav>
+      <h2>Menú</h2>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#ofertas">Ofertas</a></li>
+        <li><a href="#comprar">Realizar Compra</a></li>
+      </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+
+      <!-- Sección Inicio -->
+      <section id="inicio">
+        <h2>Bienvenido</h2>
+        <p>Explora nuestra tienda virtual y simula la compra de tus productos favoritos.</p>
+      </section>
+
+      <!-- Catálogo -->
+      <section id="catalogo">
+        <h2>Catálogo de Productos</h2>
+        <ul>
+          <li>Camiseta - $12.50</li>
+          <li>Gorra - $8.75</li>
+          <li>Pantalón - $15.00</li>
+          <li>Bufanda - $6.25</li>
+          <li>Zapatos - $10.00</li>
+        </ul>
+      </section>
+
+      <!-- Ofertas -->
+      <section id="ofertas">
+        <h2>Ofertas</h2>
+        <p>🎉 20% de descuento en compras mayores a $50.</p>
+        <p>👟 Compra 2 pares de zapatos y obtén una bufanda gratis.</p>
+      </section>
+
+      <!-- Formulario de compra -->
+      <section id="comprar">
+        <h2>Formulario de Compra</h2>
+        <form action="procesar.php" method="post">
+          
+          <fieldset>
+            <legend>Datos del comprador</legend>
+            <label>Cédula:</label>
+            <input type="number" name="cedula" required><br>
+            <label>Apellidos y Nombres:</label>
+            <input type="text" name="nombre" required><br>
+            <label>Fecha de compra:</label>
+            <input type="date" name="fecha" required><br>
+          </fieldset>
+
+          <fieldset>
+            <legend>Tabla de productos</legend>
+            <table>
+              <tr><th>Producto</th><th>Cantidad</th></tr>
+              <tr>
+                <td>
+                  <select name="producto1" required>
+                    <option value="">Seleccione...</option>
+                    <option value="12.50">Camiseta</option>
+                    <option value="8.75">Gorra</option>
+                    <option value="15.00">Pantalón</option>
+                    <option value="6.25">Bufanda</option>
+                    <option value="10.00">Zapatos</option>
+                  </select>
+                </td>
+                <td><input type="number" name="cantidad1" min="1" required></td>
+              </tr>
+              <tr>
+                <td>
+                  <select name="producto2" required>
+                    <option value="">Seleccione...</option>
+                    <option value="12.50">Camiseta</option>
+                    <option value="8.75">Gorra</option>
+                    <option value="15.00">Pantalón</option>
+                    <option value="6.25">Bufanda</option>
+                    <option value="10.00">Zapatos</option>
+                  </select>
+                </td>
+                <td><input type="number" name="cantidad2" min="1" required></td>
+              </tr>
+              <tr>
+                <td>
+                  <select name="producto3" required>
+                    <option value="">Seleccione...</option>
+                    <option value="12.50">Camiseta</option>
+                    <option value="8.75">Gorra</option>
+                    <option value="15.00">Pantalón</option>
+                    <option value="6.25">Bufanda</option>
+                    <option value="10.00">Zapatos</option>
+                  </select>
+                </td>
+                <td><input type="number" name="cantidad3" min="1" required></td>
+              </tr>
+              <tr>
+                <td>
+                  <select name="producto4" required>
+                    <option value="">Seleccione...</option>
+                    <option value="12.50">Camiseta</option>
+                    <option value="8.75">Gorra</option>
+                    <option value="15.00">Pantalón</option>
+                    <option value="6.25">Bufanda</option>
+                    <option value="10.00">Zapatos</option>
+                  </select>
+                </td>
+                <td><input type="number" name="cantidad4" min="1" required></td>
+              </tr>
+              <tr>
+                <td>
+                  <select name="producto5" required>
+                    <option value="">Seleccione...</option>
+                    <option value="12.50">Camiseta</option>
+                    <option value="8.75">Gorra</option>
+                    <option value="15.00">Pantalón</option>
+                    <option value="6.25">Bufanda</option>
+                    <option value="10.00">Zapatos</option>
+                  </select>
+                </td>
+                <td><input type="number" name="cantidad5" min="1" required></td>
+              </tr>
+            </table>
+          </fieldset>
+
+          <div class="botones">
+            <input type="submit" value="Procesar Compra">
+            <input type="reset" value="Cancelar Compra">
+          </div>
+
+        </form>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>© 2025 Tienda de Productos | Desarrollado por Kevin Ancha</p>
+  </footer>
+
+</body>
+</html>
+

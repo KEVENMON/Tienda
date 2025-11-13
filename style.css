@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* Encabezado */
+header {
+  background-color: #4CAF50;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+}
+header .logo {
+  width: 50px;
+  margin-right: 15px;
+}
+
+/* Contenedor principal */
+.container {
+  display: flex;
+}
+
+/* Barra lateral */
+nav {
+  background-color: #333;
+  color: white;
+  width: 220px;
+  padding: 15px;
+  height: calc(100vh - 70px);
+  position: sticky;
+  top: 0;
+}
+nav h2 {
+  text-align: center;
+  color: #00e0ff;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav ul li {
+  margin: 10px 0;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+nav ul li a:hover {
+  color: #00e0ff;
+}
+
+/* Contenido principal */
+main {
+  flex-grow: 1;
+  padding: 20px;
+  background: white;
+}
+section {
+  margin-bottom: 40px;
+}
+h2 {
+  color: #333;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 5px;
+}
+
+/* Tabla y formulario */
+fieldset {
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+legend {
+  font-weight: bold;
+  color: #4CAF50;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+.botones {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+input[type="submit"], input[type="reset"] {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+input[type="reset"] {
+  background-color: #f44336;
+}
+input[type="submit"]:hover, input[type="reset"]:hover {
+  opacity: 0.8;
+}
+
+/* Pie de página */
+footer {
+  text-align: center;
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  font-size: 0.9em;
+}
